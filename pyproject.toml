@@ -8,6 +8,8 @@ dependencies = [
     "geopandas>=1.2.0",
     "matplotlib>=3.11.2",
     "pandas>=3.0.6",
+    "planetary-computer>=1.0.0",
+    "pystac-client>=0.9.1",
     "rasterio>=1.5.2",
 ]
 
