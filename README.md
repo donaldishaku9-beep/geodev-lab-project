@@ -38,3 +38,4 @@ Weeks 8 and 9 run on my Month 1 data: [mydata.csv](./mydata.csv) is my GRID3 sch
 - Week 10: GeoPandas. Loaded, checked, joined and mapped my schools layer in code.
 - Week 11: CRS and spatial operations. Reprojected to EPSG:32632 and measured school counts per 1 km cell and the share of my ward beyond 1.5 km of a school.
 - Week 12: Rasters. Computed NDVI for my ward in Minna and summarised mean elevation per 1 km grid cell.
+- Week 13: Batch processing. [my_batch.py](./month-03/week-13/my_batch.py) reprojects every GeoPackage in a folder of my own layers to EPSG:32632 and logs each run.

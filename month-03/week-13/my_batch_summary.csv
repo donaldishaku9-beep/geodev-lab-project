@@ -1,0 +1,5 @@
+file,status,rows,crs_before,invalid,note
+broken_layer.gpkg,failed,,,,'data\raw\my_layers\broken_layer.gpkg' not recognized as being in a supported file format.; It might help to specify the
+Highway_Tudun_Wada_South.gpkg,done,869,EPSG:4326,0,
+schools_32632.gpkg,done,47,EPSG:32632,0,
+study_area_32632.gpkg,done,1,EPSG:32632,0,
